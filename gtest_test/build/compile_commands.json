@@ -1,0 +1,68 @@
+[
+{
+  "directory": "C:/code7/gtest_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/code7/gtest_test -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest/include -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\run_tests.dir\\gtests\\tests.cpp.obj -c C:\\code7\\gtest_test\\gtests\\tests.cpp",
+  "file": "C:/code7/gtest_test/gtests/tests.cpp",
+  "output": "C:/code7/gtest_test/build/CMakeFiles/run_tests.dir/gtests/tests.cpp.obj"
+},
+{
+  "directory": "C:/code7/gtest_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/code7/gtest_test -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest/include -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\run_tests.dir\\task3.cpp.obj -c C:\\code7\\gtest_test\\task3.cpp",
+  "file": "C:/code7/gtest_test/task3.cpp",
+  "output": "C:/code7/gtest_test/build/CMakeFiles/run_tests.dir/task3.cpp.obj"
+},
+{
+  "directory": "C:/code7/gtest_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/code7/gtest_test -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest/include -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\run_tests.dir\\task4.cpp.obj -c C:\\code7\\gtest_test\\task4.cpp",
+  "file": "C:/code7/gtest_test/task4.cpp",
+  "output": "C:/code7/gtest_test/build/CMakeFiles/run_tests.dir/task4.cpp.obj"
+},
+{
+  "directory": "C:/code7/gtest_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/code7/gtest_test -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest/include -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\run_tests.dir\\task5.cpp.obj -c C:\\code7\\gtest_test\\task5.cpp",
+  "file": "C:/code7/gtest_test/task5.cpp",
+  "output": "C:/code7/gtest_test/build/CMakeFiles/run_tests.dir/task5.cpp.obj"
+},
+{
+  "directory": "C:/code7/gtest_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/code7/gtest_test -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest/include -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\run_tests.dir\\task6.cpp.obj -c C:\\code7\\gtest_test\\task6.cpp",
+  "file": "C:/code7/gtest_test/task6.cpp",
+  "output": "C:/code7/gtest_test/build/CMakeFiles/run_tests.dir/task6.cpp.obj"
+},
+{
+  "directory": "C:/code7/gtest_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/code7/gtest_test -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest/include -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\run_tests.dir\\task7.cpp.obj -c C:\\code7\\gtest_test\\task7.cpp",
+  "file": "C:/code7/gtest_test/task7.cpp",
+  "output": "C:/code7/gtest_test/build/CMakeFiles/run_tests.dir/task7.cpp.obj"
+},
+{
+  "directory": "C:/code7/gtest_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/code7/gtest_test -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest/include -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest -g -std=gnu++17 -o CMakeFiles\\run_tests.dir\\task8.cpp.obj -c C:\\code7\\gtest_test\\task8.cpp",
+  "file": "C:/code7/gtest_test/task8.cpp",
+  "output": "C:/code7/gtest_test/build/CMakeFiles/run_tests.dir/task8.cpp.obj"
+},
+{
+  "directory": "C:/code7/gtest_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/code7/gtest_test/build/_deps/googletest-src/googlemock/include -IC:/code7/gtest_test/build/_deps/googletest-src/googlemock -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest/include -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googlemock\\CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c C:\\code7\\gtest_test\\build\\_deps\\googletest-src\\googlemock\\src\\gmock-all.cc",
+  "file": "C:/code7/gtest_test/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "C:/code7/gtest_test/build/_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj"
+},
+{
+  "directory": "C:/code7/gtest_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -isystem C:/code7/gtest_test/build/_deps/googletest-src/googlemock/include -isystem C:/code7/gtest_test/build/_deps/googletest-src/googlemock -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest/include -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googlemock\\CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c C:\\code7\\gtest_test\\build\\_deps\\googletest-src\\googlemock\\src\\gmock_main.cc",
+  "file": "C:/code7/gtest_test/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "C:/code7/gtest_test/build/_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj"
+},
+{
+  "directory": "C:/code7/gtest_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/code7/gtest_test/build/_deps/googletest-src/googletest/include -IC:/code7/gtest_test/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googletest\\CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c C:\\code7\\gtest_test\\build\\_deps\\googletest-src\\googletest\\src\\gtest-all.cc",
+  "file": "C:/code7/gtest_test/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "C:/code7/gtest_test/build/_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
+},
+{
+  "directory": "C:/code7/gtest_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest/include -isystem C:/code7/gtest_test/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o _deps\\googletest-build\\googletest\\CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c C:\\code7\\gtest_test\\build\\_deps\\googletest-src\\googletest\\src\\gtest_main.cc",
+  "file": "C:/code7/gtest_test/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "C:/code7/gtest_test/build/_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj"
+}
+]

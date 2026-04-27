@@ -1,0 +1,4 @@
+# ninja log v7
+8	86	7990036225887601	CMakeFiles/test_task1.dir/task1.cpp.obj	333d2246cc234af
+6	518	7990036885892714	CMakeFiles/test_task1.dir/test_task1.cpp.obj	142c9b9f4b63c8d6
+518	685	7990036891029883	test_task1.exe	42b61819c048a3ab

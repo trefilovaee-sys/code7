@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/code7/assert_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\test_task1.dir\\test_task1.cpp.obj -c C:\\code7\\assert_test\\test_task1.cpp",
+  "file": "C:/code7/assert_test/test_task1.cpp",
+  "output": "C:/code7/assert_test/build/CMakeFiles/test_task1.dir/test_task1.cpp.obj"
+},
+{
+  "directory": "C:/code7/assert_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\test_task1.dir\\task1.cpp.obj -c C:\\code7\\assert_test\\task1.cpp",
+  "file": "C:/code7/assert_test/task1.cpp",
+  "output": "C:/code7/assert_test/build/CMakeFiles/test_task1.dir/task1.cpp.obj"
+}
+]

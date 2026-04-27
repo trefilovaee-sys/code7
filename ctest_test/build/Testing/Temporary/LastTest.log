@@ -1,0 +1,48 @@
+Start testing: Apr 27 21:53 Новосибирское стандартное время
+----------------------------------------------------------
+1/3 Testing: test_reach_false
+1/3 Test: test_reach_false
+Command: "C:/code7/ctest_test/build/tests/test_reach_false.exe"
+Directory: C:/code7/ctest_test/build/tests
+"test_reach_false" start time: Apr 27 21:53 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   9.28 sec
+----------------------------------------------------------
+Test Passed.
+"test_reach_false" end time: Apr 27 21:53 Новосибирское стандартное время
+"test_reach_false" time elapsed: 00:00:09
+----------------------------------------------------------
+
+2/3 Testing: test_reach_parity
+2/3 Test: test_reach_parity
+Command: "C:/code7/ctest_test/build/tests/test_reach_parity.exe"
+Directory: C:/code7/ctest_test/build/tests
+"test_reach_parity" start time: Apr 27 21:53 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.74 sec
+----------------------------------------------------------
+Test Passed.
+"test_reach_parity" end time: Apr 27 21:53 Новосибирское стандартное время
+"test_reach_parity" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/3 Testing: test_reach_true
+3/3 Test: test_reach_true
+Command: "C:/code7/ctest_test/build/tests/test_reach_true.exe"
+Directory: C:/code7/ctest_test/build/tests
+"test_reach_true" start time: Apr 27 21:53 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_reach_true" end time: Apr 27 21:53 Новосибирское стандартное время
+"test_reach_true" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Apr 27 21:53 Новосибирское стандартное время

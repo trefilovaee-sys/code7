@@ -1,0 +1,3 @@
+C:/code7/assert_test/build/CMakeFiles/test_task1.dir
+C:/code7/assert_test/build/CMakeFiles/edit_cache.dir
+C:/code7/assert_test/build/CMakeFiles/rebuild_cache.dir

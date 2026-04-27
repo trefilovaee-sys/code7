@@ -1,0 +1,19 @@
+# ninja log v7
+3	54	7990047879279432	C:/code7/ctest_test/build/CMakeFiles/cmake.verify_globs	1d54dd04563da06c
+60	373	7990041259957824	tests/CMakeFiles/test_reach_false.dir/__/task2.cpp.obj	2c14246212ab3859
+119	476	7990041260535716	tests/CMakeFiles/test_reach_true.dir/__/task2.cpp.obj	524979d5160ea0b
+74	408	7990041260090044	tests/CMakeFiles/test_reach_parity.dir/__/task2.cpp.obj	40b5a3dcb0ac16c2
+54	253	7990041259882595	tests/CMakeFiles/test_reach_false.dir/test_reach_false.cpp.obj	c6267050fefa118
+67	273	7990041260019022	tests/CMakeFiles/test_reach_parity.dir/test_reach_parity.cpp.obj	bc96ca357efd17e7
+111	311	7990041260458177	tests/CMakeFiles/test_reach_true.dir/test_reach_true.cpp.obj	2997f58fb117ddea
+373	559	7990041263085774	tests/test_reach_false.exe	67c30548b56b47b4
+408	588	7990041263438682	tests/test_reach_parity.exe	e1fdc68132306d31
+477	694	7990041264099143	tests/test_reach_true.exe	54c79ea0c4e50ebb
+3	47	7990061142754883	C:/code7/ctest_test/build/CMakeFiles/cmake.verify_globs	1d54dd04563da06c
+3	50	7990061322892183	C:/code7/ctest_test/build/CMakeFiles/cmake.verify_globs	1d54dd04563da06c
+63	207	7990061323502486	tests/CMakeFiles/test_reach_parity.dir/test_reach_parity.cpp.obj	bc96ca357efd17e7
+56	225	7990061323431715	tests/CMakeFiles/test_reach_false.dir/test_reach_false.cpp.obj	c6267050fefa118
+70	242	7990061323562115	tests/CMakeFiles/test_reach_true.dir/test_reach_true.cpp.obj	2997f58fb117ddea
+242	727	7990061325287773	tests/test_reach_true.exe	54c79ea0c4e50ebb
+225	729	7990061325124356	tests/test_reach_false.exe	67c30548b56b47b4
+207	729	7990061324947574	tests/test_reach_parity.exe	e1fdc68132306d31

@@ -1,0 +1,38 @@
+[
+{
+  "directory": "C:/code7/ctest_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/code7/ctest_test/tests/.. -g -std=gnu++17 -o tests\\CMakeFiles\\test_reach_false.dir\\test_reach_false.cpp.obj -c C:\\code7\\ctest_test\\tests\\test_reach_false.cpp",
+  "file": "C:/code7/ctest_test/tests/test_reach_false.cpp",
+  "output": "C:/code7/ctest_test/build/tests/CMakeFiles/test_reach_false.dir/test_reach_false.cpp.obj"
+},
+{
+  "directory": "C:/code7/ctest_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/code7/ctest_test/tests/.. -g -std=gnu++17 -o tests\\CMakeFiles\\test_reach_false.dir\\__\\task2.cpp.obj -c C:\\code7\\ctest_test\\task2.cpp",
+  "file": "C:/code7/ctest_test/task2.cpp",
+  "output": "C:/code7/ctest_test/build/tests/CMakeFiles/test_reach_false.dir/__/task2.cpp.obj"
+},
+{
+  "directory": "C:/code7/ctest_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/code7/ctest_test/tests/.. -g -std=gnu++17 -o tests\\CMakeFiles\\test_reach_parity.dir\\test_reach_parity.cpp.obj -c C:\\code7\\ctest_test\\tests\\test_reach_parity.cpp",
+  "file": "C:/code7/ctest_test/tests/test_reach_parity.cpp",
+  "output": "C:/code7/ctest_test/build/tests/CMakeFiles/test_reach_parity.dir/test_reach_parity.cpp.obj"
+},
+{
+  "directory": "C:/code7/ctest_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/code7/ctest_test/tests/.. -g -std=gnu++17 -o tests\\CMakeFiles\\test_reach_parity.dir\\__\\task2.cpp.obj -c C:\\code7\\ctest_test\\task2.cpp",
+  "file": "C:/code7/ctest_test/task2.cpp",
+  "output": "C:/code7/ctest_test/build/tests/CMakeFiles/test_reach_parity.dir/__/task2.cpp.obj"
+},
+{
+  "directory": "C:/code7/ctest_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/code7/ctest_test/tests/.. -g -std=gnu++17 -o tests\\CMakeFiles\\test_reach_true.dir\\test_reach_true.cpp.obj -c C:\\code7\\ctest_test\\tests\\test_reach_true.cpp",
+  "file": "C:/code7/ctest_test/tests/test_reach_true.cpp",
+  "output": "C:/code7/ctest_test/build/tests/CMakeFiles/test_reach_true.dir/test_reach_true.cpp.obj"
+},
+{
+  "directory": "C:/code7/ctest_test/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe -IC:/code7/ctest_test/tests/.. -g -std=gnu++17 -o tests\\CMakeFiles\\test_reach_true.dir\\__\\task2.cpp.obj -c C:\\code7\\ctest_test\\task2.cpp",
+  "file": "C:/code7/ctest_test/task2.cpp",
+  "output": "C:/code7/ctest_test/build/tests/CMakeFiles/test_reach_true.dir/__/task2.cpp.obj"
+}
+]
